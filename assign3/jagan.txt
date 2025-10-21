@@ -1,0 +1,41 @@
+ArrayList
+
+Implements the List interface and backed by a dynamic array.
+
+Maintains insertion order and allows duplicate elements.
+
+Provides fast random access with get(index) in O(1) time.
+
+Insertions/deletions  are slower due to shifting.
+
+Best for scenarios where frequent read/access by index is needed.
+
+
+
+LinkedList
+
+Implements the List and Deque interfaces, backed by a doubly linked list.
+
+Maintains insertion order and allows duplicates.
+
+Slower random access; get(index) takes O(n) time.
+
+Insertions/removals at the beginning or end are fast (O(1)).
+
+Ideal for cases with frequent insert/delete operations.
+
+
+ 
+HashSet
+
+Implements the Set interface and backed by a HashMap.
+
+Does not maintain insertion order.
+
+Does not allow duplicates; only one null element allowed.
+
+Very fast operations: add, remove, and contains in O(1) average time.
+
+Best for storing unique elements and performing fast lookups.
+
+
